@@ -1,0 +1,82 @@
+nav{
+      background-color: rgb(24, 24, 87);
+      color: white;
+      padding: 9px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+}
+nav h1{
+    font-size: 40px;
+    margin-left: 25px;
+}
+nav input{
+    margin-right: 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: none;
+    padding: 4px 0;
+    text-align: center;
+}
+.search{
+      font-size: 17px;
+    padding: 0px 15px;
+    color: #e2b40e;
+    border: 1px solid #e2b40e;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.search:hover{
+       background-color: #e2b40e;
+    color: black;
+}
+
+button.create {
+    font-size: 17px;
+    padding: 8px 15px;
+    color: #e2b40e;
+    border: 1px solid #e2b40e;
+    margin-right: 40px;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button.create:hover{
+    background-color: #e2b40e;
+    color: black;
+}
+thead tr{
+    background-color: #f2f2f2;
+}
+thead  th{
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+tbody td{
+       border: 1px solid #ccc;
+    padding: 10px;
+}
+.delete{
+    margin-left: 10px;
+    border: 1px solid rgb(216, 47, 47);
+    color: rgb(216, 47, 47);
+    padding: 4px 14px;
+    background-color: white;
+    border-radius: 4px;
+}
+.delete:hover{
+    background-color: rgb(216, 47, 47);
+    color: black;
+}
+.edit{
+padding: 4px 14px;
+    border: 1px solid #e2b40e;
+  color: #e2b40e;
+  background-color: white;
+  border-radius: 4px;
+}
+.edit:hover{
+        background-color: #e2b40e;
+    color: black;
+}
